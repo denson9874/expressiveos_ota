@@ -36,10 +36,11 @@ On 1.3, open Settings → System → System updates and install 1.3.1 as a compa
 - Now: the file picker opens straight to Downloads and accepts both plain XML and Base64-encoded files, and Google Photos compatibility defaults to off in both Studio and the framework so native Pixel features work out of the box (you can still turn it on anytime in Expressive Studio → Miscellaneous → Spoofing hub).
 
 4. 🔓 Updated Wild Kernels r23
-- Before: 1.3 shipped Wild Kernels r22 (6.1.162). Now: updated to Wild Kernels r23 (6.1.172 June 2026 GKI with BakaSU and susfs built in) alongside November CP4A.261105.040.A1 firmware. Nothing gets root until you allow it in BakaSU.
+- Before: 1.3 shipped Wild Kernels r22 (6.1.162). Now: updated to Wild Kernels r23 (6.1.162 March 2026 GKI with BakaSU and susfs built in, fixing the 6.1.172 ALSA wait_time audio stuttering regression) alongside November CP4A.261105.040.A1 firmware. Nothing gets root until you allow it in BakaSU.
 - Install the BakaSU app from Release (https://github.com/Baka-SU/BakaSU/releases) or Nightly (https://github.com/Baka-SU/BakaSU/actions), or pick Stock in the web installer / flash boot-stock.img (fastboot flash boot <that file>) for an unrooted boot image.
 
 5. 🔧 Post-OTA merges, Audio, Recovery, Face Unlock & Contacts
+- OTA Updater & incremental timestamps: fixed Updater keeping an already-installed incremental cached after rebooting into the target build, and stopped bumping incremental feed timestamps by +1s.
 - Post-OTA snapshot merges: fixed two Virtual A/B bugs (snapuserd unaligned-sector buffer sizing and pkill -SIGNAL argument parsing) that could stall background partition merges after an OTA reboot.
 - Custom contact ringtones: fixed a ContactsProvider lookup-key collision that crashed Google Contacts when assigning a custom ringtone to a contact.
 - Face Unlock enrollment: restored posture-guided Pixel Face Unlock setup and fixed a bug where rotating or folding the screen opened a duplicate enrollment screen.
@@ -50,11 +51,11 @@ On 1.3, open Settings → System → System updates and install 1.3.1 as a compa
 😄 ROM Humor
 ==============================
 
-💬 *"Connecting…" is a great status message when it lasts two seconds, not two days. RCS got the memo.
+💬 "Connecting…" is a great status message when it lasts two seconds, not two days. RCS got the memo.
 
-🏃 *Expressive Launcher compiled 35 MB of native code on the build server so your phone wouldn't have to do homework on first boot.
+🏃 Expressive Launcher compiled 35 MB of native code on the build server so your phone wouldn't have to do homework on first boot.
 
-📦 *Pack your backups casually over coffee now — December's 2.0 is moving into a brand-new house.
+📦 Pack your backups casually over coffee now — December's 2.0 is moving into a brand-new house.
 
 ───────────────────────
 
@@ -84,10 +85,10 @@ Answer: ExpressiveOS 1.3.1! Winter Camellia, polished and ready before 2.0 lands
 ==============================
 
 - ROM Version: 1.3.1, Official
-- Build: ExpressiveOS-17.0-20261126-husky-1.3.1-Official-r2
+- Build: ExpressiveOS-17.0-20261128-husky-1.3.1-Official
 - Android: 17, security patch 2026-11-01
-- Fastboot package SHA-256: 6a57d8c5d25f35ad0c7ed7a445c34313238b976e034ca5e92657be71114a1854
-- Kit revision: 46ed85cc6e9d63d25d0860f36b40e1b29865d46b
+- Fastboot package SHA-256: 2e610d1df2731a369fbfc0389b5c8049c16e86704d9c388b084132b5d46b9aaa
+- Kit revision: e371a6b6f5b003d019e5dd39291354ce6de5161c
 - Signing keys: the same ExpressiveOS release keys as every release since 1.0, so 1.3.1 installs over 1.3 in place through the Updater.
 
 🔗 Links & Downloads:
