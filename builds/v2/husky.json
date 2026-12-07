@@ -1,3 +1,23 @@
 {
-  "response": []
+  "response": [
+    {
+      "maintainer": "denson9874",
+      "currently_maintained": true,
+      "oem": "Google",
+      "device": "Pixel 8 Pro",
+      "filename": "ExpressiveOS-17.0-20261207-husky-2.0-Official.zip",
+      "download": "https://ota-mirror.daryldenson-apps.workers.dev/expressiveos/v2/husky/ota/ExpressiveOS-17.0-20261207-husky-2.0-Official.zip",
+      "timestamp": 1796611446,
+      "md5": "410d1df9409e976c62a5ffa7b6abc3c2",
+      "sha256": "12c8faae2caa1b94ef77675ffcde9535c80b823290c31bf2872fe5efbc2bff79",
+      "size": 3664564893,
+      "version": "2.0",
+      "buildtype": "user",
+      "os_patch_level": "2026-12-05",
+      "forum": "",
+      "firmware": "https://developers.google.com/android/images#husky",
+      "paypal": "",
+      "github": "denson9874"
+    }
+  ]
 }

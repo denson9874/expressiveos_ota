@@ -1,0 +1,84 @@
+ExpressiveOS 2.0 for the Pixel 11 Pro
+==============================
+
+ExpressiveOS 2.0 is rebuilt from the ground up directly on Android 17 AOSP (December 2026 CP4A security patch) with a cohesive system-wide Material 3 Expressive revamp, a live Pure Black AMOLED dark theme, Expressive Launcher 5.2.8, live Theme Store & icon pack theming, status bar tap-to-scroll-to-top, updated Wild Kernels root out of the box, and its own 2.0 update channel.
+Because 2.0 moves to a clean AOSP foundation, installing it from 1.x or stock Android requires a clean install that wipes the phone — back up your data first. Future 2.x updates install in place through the Updater as usual.
+
+───────────────────────
+
+✨ What's New & Improved
+==============================
+
+1. 🎨 Material 3 Expressive across the ROM
+- Default Expressive palette & Google Sans Flex: clean installs start on a wallpaper-driven Material 3 Expressive palette with unified Google Sans Flex typography, pill actions (1000dp), 28dp sheets and dialogs, and segmented 24dp/4dp settings cards across Settings, Expressive Studio, and built-in system apps.
+- Live Pure Black dark theme: toggle Pure black in Settings → Display & touch → Dark theme for a true #000000 AMOLED canvas with subtle elevated neutral-dark cards across Settings, Quick Settings, notification shade, system dialogs, Expressive Studio, built-in apps, and Expressive Launcher — applied live without rebooting.
+- SystemUI & hero surfaces: frosted Kawase blur with high-contrast tonal scrims across Quick Settings, notifications, the Volume panel and ringer drawer, Power menu, Screenshot and Clipboard shelves, Biometric prompt, and system dialogs, paired with physics-based spring motion and haptic detents.
+- Theme Store & live icon packs: system icon themes and Play Store / Theme Store icon packs apply live across Quick Settings tiles, the home screen, and the App Drawer, with polished seasonal Settings banners.
+- Revamped built-in apps & Easter egg: updated Updater (with wavy progress), AppLocker, Sandbox, Theme Store, Weather, GameSpace, Freeform & Sidebar, Bluetooth helper, Quick Tap, Header gallery, and a new interactive physics-driven ExpressiveOS 2.0 Easter egg.
+- Tap status bar to scroll to top: tap the status bar in supported apps to smoothly scroll lists and pages back to the top (configurable in Settings → Expressive Studio → Status bar).
+
+2. 🚀 Expressive Launcher 5.2.8
+- Material 3 Expressive cohesion: synchronized OS wallpaper colors across widgets, themed icons, and controls, segmented settings groups and long-press menus, 28dp sheets, spring-animated Overview and search surfaces, crisp folder animations, clean App Drawer search bar, balanced At a Glance spacing, and full Pure Black support.
+- Integrated ExpressiveOS shortcuts: jump straight into Expressive Studio from the home screen long-press menu, lock apps from icon popups via Sandbox App Lock, and launch apps into Freeform floating windows or lock tasks directly from Overview.
+- Folder Covers: tap a Folder Cover to launch its primary app, or swipe up on the cover to open the full folder.
+- Faster startup: Expressive Launcher is ahead-of-time compiled into native code during the build, cutting cold-start and gesture transition hitches.
+- Lower memory & battery use: background graphics memory and idle wakeups on Adaptive refresh-rate screens are reduced.
+- Default Home & launcher switch: Expressive Launcher is the default Home app out of the box with no setup prompt, and Expressive Studio's launcher switch lets you swap cleanly between Expressive Launcher and Pixel Launcher.
+
+3. 🔓 Root, out of the box (Wild Kernels r23)
+- Ships with Wild Kernels 6.12.92 (BakaSU and susfs built in). Nothing gets root until you allow it in the BakaSU app.
+- Install the Nightly BakaSU manager APK from https://github.com/Baka-SU/BakaSU/actions.
+- Don't want root? Pick Stock in the web installer, or flash the matching boot-stock.img (fastboot flash boot <that file>).
+
+4. 🔊 Audio & Face Unlock refinements
+- Face Unlock & ViPER4Android: restored Pixel Face Unlock posture-guided enrollment in Settings and mounts ViPER4Android's AIDL driver earlier during boot so the audio HAL always sees it on first start.
+- Silk Aurora & Kinetic Bloom boot animations: pick Silk Aurora or the Material 3 Expressive Kinetic Bloom boot animation in Settings → Expressive Studio → Themes → Boot animation.
+
+───────────────────────
+
+😄 ROM Humor
+==============================
+
+🧹 We took out the middleman, kept the good parts, and taught the launcher to finish its homework before the phone even boots.
+
+🔑 Root is still in the box, and it still waits politely at the door until you invite an app in.
+
+───────────────────────
+
+💬 Community Notes
+==============================
+
+- Who it's for: the Pixel 11 Pro (grizzly) only. Install the build made for your exact phone.
+- Moving from 1.x: ExpressiveOS 2.0 uses a separate v2 update channel and requires a one-time clean install via the web installer or fastboot (which wipes data). Phones remaining on 1.3 continue to have their 1.3 downloads hosted separately.
+- Stock firmware: flash Google's December 2026 factory image (CP4A.261205.008.B2) for your phone before clean-flashing ExpressiveOS 2.0.
+- Found a bug? Post it in the Bugs topic of the Expressive Group on Telegram.
+
+───────────────────────
+
+🧩 Release Riddle
+==============================
+
+I start from scratch without changing my name, drop a layer I no longer need, and open the door to a brand-new number. What am I?
+
+Answer: ExpressiveOS 2.0! Same ExpressiveOS, built fresh on pure Android 17 AOSP. ✨
+
+───────────────────────
+
+🛡️ Verification & Technical Details
+==============================
+
+- ROM Version: 2.0, Official
+- Build: ExpressiveOS-17.0-20261207-grizzly-2.0-Official
+- Android: 17, security patch 2026-12-05
+- Fastboot package SHA-256: b37428f5c6fa8bb2d65dc933066fe5dabacd7322af4ba166b0814455acbd24ce
+- Kit revision: cf1b69d8359c9feaa5d86205cff023124b5f5386
+- Signing keys: signed with the pinned ExpressiveOS release keys and verified boot key.
+
+🔗 Links & Downloads:
+- Web installer: https://expressiveos-flash.daryldenson-apps.workers.dev
+- Downloads: https://expressiveos-flash.daryldenson-apps.workers.dev
+- BakaSU app (Nightly): https://github.com/Baka-SU/BakaSU/actions
+- Source code: https://github.com/ExpressiveOS
+- Announcements Channel: @ExpressiveGroup (https://t.me/ExpressiveGroup)
+
+ExpressiveOS is an independent ROM built on AOSP. See each source repository's license and upstream notices.
