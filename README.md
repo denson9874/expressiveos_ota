@@ -17,7 +17,9 @@ An ExpressiveOS build's Updater reads the files here, on `main`:
   Updater reports that there are no updates.
 - `changelogs/<device>.txt`: what changed in that build.
 - `builds/v2/<device>.json` and `changelogs/v2/<device>.txt`: the isolated feed for ExpressiveOS 2.0
-  (pure-AOSP) builds, keeping 2.0 OTAs separate from 1.x (`builds/` and `changelogs/`).
+  (pure-AOSP) Official GApps builds, keeping 2.0 OTAs separate from 1.x (`builds/` and `changelogs/`).
+- `builds/v2-vanilla/<device>.json` and `changelogs/v2-vanilla/<device>.txt`: the isolated feed for
+  ExpressiveOS 2.0 Vanilla (`WITH_GMS=false`) builds.
 - `devices/images/<device>.webp`: the phone's picture, shown by Settings > About phone.
 
 The release step updates both after the OTA package has been uploaded. The Updater only installs
