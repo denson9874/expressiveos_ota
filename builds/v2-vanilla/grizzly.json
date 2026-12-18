@@ -1,3 +1,24 @@
 {
-  "response": []
+  "response": [
+    {
+      "maintainer": "mjevange",
+      "currently_maintained": true,
+      "oem": "Google",
+      "device": "Pixel 11 Pro",
+      "filename": "ExpressiveOS-17.0-20261217-grizzly-2.0-Vanilla-Official-ota.zip",
+      "download": "https://eos.mje.ninja/grizzly/ExpressiveOS-17.0-20261217-grizzly-2.0-Vanilla-Official/ExpressiveOS-17.0-20261217-grizzly-2.0-Vanilla-Official-ota.zip",
+      "timestamp": 1797546125,
+      "md5": "64d740c14a27c2a9d50403efa9b1e7b2",
+      "sha256": "c987703290e4863d39e1aaca22e912c4e37a2cd61dc3b1f6871a913c211908e4",
+      "size": 2531995429,
+      "version": "2.0-Vanilla",
+      "buildtype": "user",
+      "os_patch_level": "2026-12-05",
+      "ota_property_files": "payload_metadata.bin:3720:45128,payload.bin:3720:2531988700,payload_properties.txt:2531992478:155,apex_info.pb:1786:1442,care_map.pb:3275:398,metadata:69:688,metadata.pb:825:913",
+      "forum": "",
+      "firmware": "https://eos.mje.ninja/grizzly/firmware/CP4A.261205.008.B2/",
+      "paypal": "",
+      "github": "mjevange"
+    }
+  ]
 }
