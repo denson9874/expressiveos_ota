@@ -1,116 +1,81 @@
-ExpressiveOS 2.0 Vanilla for the Pixel 11 Pro
+ExpressiveOS 2.0.1 Vanilla for the Pixel 11 Pro
 ==============================
 
-ExpressiveOS Vanilla is ExpressiveOS 2.0 with no Google apps and no Google services: the same Material 3 Expressive design, Expressive Studio and Expressive Launcher, with open-source apps for everyday use. A few components from Google's stock Pixel software stay in because the hardware needs them, such as the eSIM manager. There is no Play Store, no Play services and no Google account.
-This is the first Vanilla release. Installing it is a clean install that wipes the phone, so back up first. Later Vanilla updates install in place through the Updater and keep your apps and data.
+ExpressiveOS 2.0.1 Vanilla is the first update for ExpressiveOS Vanilla, the edition without Google apps or Google services. It brings opt-in Frosted & Liquid Glass, Quick Settings Studio, Pie Controls and an interactive What's New tour, upgrades to Expressive Launcher 5.3.0 and Wild Kernels r24 (BakaSU v1.0.0), and fixes issues reported by the community.
+Already on ExpressiveOS 2.0 Vanilla? Open Settings → System → Updater to install 2.0.1 Vanilla in place, keeping your apps and data. Coming from the Google-apps edition, another ROM or stock Android needs a one-time clean install (back up first).
 
 ───────────────────────
 
-✨ What's in Vanilla
+✨ What's New Since 2.0 Vanilla
 ==============================
 
-1. 🍦 No Google apps, a complete phone anyway
-- A full set of open-source apps from first boot: Phone, Contacts, Messaging, Browser, Camera, Gallery, Calendar, Clock, Calculator, PDF viewer, Files and keyboard. Every one is a maintained, modern app that follows your Expressive Studio colours.
-- Screenshot editing built in: tap Edit on a screenshot to crop, rotate, straighten or draw on it.
-- Backup without an account: the built-in backup saves apps and data to a USB drive or your own WebDAV / Nextcloud storage, and the setup wizard can restore from it on a new install.
-- A setup wizard made for Vanilla: language, Wi-Fi, date and time, restore, location, fingerprint and face unlock, screen lock, theme and navigation, with no account sign-in.
-- Only what works: Quick Settings starts without the Cast and Wallet tiles, and features that depend on Google's services are left out instead of failing quietly.
+1. 🫧 Glass, Quick Settings Studio, Pie Controls & the What's New tour
+- Frosted & Liquid Glass (Expressive Studio → Themes → Glass): keep the default opaque Solid look, or switch to Frosted or Liquid Glass across Quick Settings, notifications and system dialogs, with live frost depth and rim light.
+- Quick Settings Studio (Expressive Studio → Quick Settings → QS Studio): switch between the Expressive, Liquid Glass, Bento and Soft Tonal Quick Settings looks, and make any tile larger, up to 2x2.
+- Pie Controls (Expressive Studio → Gestures → Pie Controls): an optional radial navigation wheel from the screen edge.
+- What's New tour: after an update, and on a fresh install, try the new looks live before reaching the home screen. Open it again any time from Expressive Studio → What's New.
 
-2. 🧩 microG, if you want it
-- Your choice, not ours: Vanilla ships without microG. If you want apps that expect Google Play services, install microG yourself as a normal app. No root and no module needed.
-- Built to accept it: signature spoofing for microG is part of the system, microG can provide network location, and every app can see it. Its Self-Check passes, push notifications arrive (also while the phone sleeps), and network location works.
-- Work profiles: microG can be allowed across your personal and work profiles.
-- Guide: https://github.com/mjevange/expressiveos-vanilla/blob/main/microg.md
+2. 🚀 Expressive Launcher 5.3.0
+- Recents on large and folded screens: Clear All is back in grid Recents, and stays reachable when rotation hides the bottom action bar.
+- Fixes and polish: the Recents Pin action no longer crashes, and the App Drawer header glass lines up cleanly around the search bar.
 
-3. 📶 Calls, eSIM and carriers
-- eSIM works without Google services: set up your eSIM in Settings as usual. It stays on the phone through a clean install.
-- Calling and data: VoLTE calls, SMS, mobile data and hotspot.
-- Wi-Fi calling, including on Verizon and carriers that use its network. After a clean install, turn Wi-Fi calling on again in Settings.
-- Call recording with the built-in Basic Call Recorder.
+3. 🔓 Wild Kernels r24 (6.12.81)
+- BakaSU v1.0.0 (35345) and susfs v2.4.0: updating the BakaSU app (https://github.com/Baka-SU/BakaSU/releases/tag/v1.0.0) no longer shows "Kernel update required". Do not tap "Direct install" in the manager. Prefer no root? Flash the matching boot-stock.img after installing.
 
-4. ✨ New in Expressive Studio and Settings
-- Flashlight from the power button: with the screen off, hold power to switch the flashlight on or off, with an optional automatic switch-off. Expressive Studio → Miscellaneous → Gestures.
-- Always-on display schedule: show the always-on display from sunset to sunrise, between times you pick, or a mix of both. Settings → Display → Lock screen.
-- Hide the gesture pill, and the space under the keyboard: two new switches, Gesture hint and Space under keyboard, in the gesture navigation settings. Turn both off and the keyboard sits at the very bottom of the screen.
-- Frosted panels done right: the Internet, Bluetooth and similar panels blur what is behind them from the first boot.
-- Fixes:
-  - Settings search keeps finding your settings after every update.
-  - The unlock button on the lock screen no longer has a faint blurred square behind it.
-  - The always-on display follows its schedule on time while the phone sleeps.
-  - Fingerprint setup no longer closes Settings when the screen lock step returns nothing.
-  - Tapping Edit on a screenshot no longer stops the screenshot tool when no editor is available.
-  - Updates refresh the system's app information properly, so the keyboard and other built-in apps keep working afterwards.
-
-5. 🚀 Look and feel
-- Expressive Launcher 5.2.9 as the home screen and recents, with Expressive Pro included.
-- Four wallpaper collections (Bloom, Dusk, Dawn, Mint) and the ExpressiveOS boot animations.
-- Everything else from ExpressiveOS 2.0: Material 3 Expressive, Pure Black, Expressive Studio.
-
-6. 🔓 Kernel, root and updates
-- Wild Kernels (6.12.81) with BakaSU (35262) and susfs built in. Nothing gets root until you grant it in the Nightly BakaSU app (https://github.com/Baka-SU/BakaSU/actions, from a run on the main branch; do not tap "Direct install" in the manager, which overwrites init_boot). Prefer no root? Flash the matching boot-stock.img, and again after each update, since updates bring the BakaSU kernel back.
-- Its own update channel: Vanilla has a separate feed in the Updater, so Vanilla phones only ever receive Vanilla builds.
-- Its own signing keys: Vanilla is signed with dedicated Vanilla release keys. Moving between the Google-apps edition and Vanilla, in either direction, is a clean install.
+4. 🛠️ Fixes
+- Status bar: Notification count badges, full-colour Colored icons for app notifications, and live Bluetooth battery for paired and dual-earbud devices.
+- Quick Settings: the Mobile data tile stays after a reboot, the Internet panel has an Enable 5G switch, and the bottom brightness slider no longer overlaps notifications.
+- Lock screen: the Charging animation and the Pulse visualizer are back.
+- Ringtones on eSIM: changing the phone ringtone now changes the ringtone you actually hear.
+- Pocket Mode no longer stays on screen after the phone wakes outside your pocket.
+- Wallpaper & style → Icons: the Show app names switch no longer flips back on its own.
+- Floating Sidebar opens and closes smoothly on the first swipe, and Game Space → Quick Start Apps no longer crashes.
 
 ───────────────────────
 
 😄 ROM Humor
 ==============================
 
-🍦 Vanilla: all of the flavour, none of the toppings you didn't order.
+🫧 Glass when you ask for it, solid when you don't: still nothing on top you didn't order.
 
 ───────────────────────
 
 💬 Community Notes
 ==============================
 
-- Who it's for: the Pixel 11 Pro (grizzly) only, and people who want a phone without Google apps. Some apps need Google services and will not work without them; microG covers many, not all.
-- Do not flash Google apps packages on Vanilla. If you want Google apps, install the standard ExpressiveOS edition instead.
-- Firmware: flash the bootloader and radio from https://eos.mje.ninja/grizzly/firmware/CP4A.261205.008.B2/ before installing. You don't need Google's full stock image.
-- Keep the bootloader unlocked. Locking it with ExpressiveOS installed stops the phone from starting.
+- Who it's for: the Pixel 11 Pro (grizzly) only.
+- Updating from 2.0 Vanilla: open Settings → System → Updater and install 2.0.1 Vanilla; your apps and data stay. If you use the stock (no-root) kernel, flash boot-stock.img again afterwards.
+- Clean install: flash the bootloader and radio from https://eos.mje.ninja/grizzly/firmware/CP4A.261205.008.B2/, then install with the web installer or fastboot. Guide: https://github.com/mjevange/expressiveos-vanilla/blob/main/install.md
+- microG stays your choice: https://github.com/mjevange/expressiveos-vanilla/blob/main/microg.md
+- Do not flash Google apps packages on Vanilla, and keep the bootloader unlocked.
 - Found a bug? Post it in the Bugs topic of the Expressive Group on Telegram and say you are on Vanilla.
-
-───────────────────────
-
-🙏 Credits
-==============================
-
-Vanilla stands on the work of these open-source projects. Thank you!
-
-- LineageOS: Phone, Contacts, Messaging, Browser (Jelly), Camera (Aperture), Gallery (Glimpse), Clock, Calculator, PDF viewer (Camelot), keyboard, the screenshot editor and the setup wizard.
-- Etar: Calendar.
-- Seedvault: backup and restore.
-- Lawnchair: the base of Expressive Launcher.
-- Basic Call Recorder by chenxiaolong: call recording.
-- Wild Kernels and BakaSU: kernel and root.
-- microG: the project that makes life without Google Play services practical.
-- Ido Ben-Hur, LuK1337, Joey, Pranav Vashi and Luca Stefani: original authors of the always-on display schedule, the gesture pill and keyboard space options, and the Settings search fix.
 
 ───────────────────────
 
 🧩 Release Riddle
 ==============================
 
-I have a store-shaped hole and never miss it, a guest room for one visitor I didn't invite, and I look my best with nothing on top. What am I?
+I am see-through only when you ask, I greet you after every update, and I still have no Google in me. What am I?
 
-Answer: ExpressiveOS Vanilla! No Google apps, room for microG if you want it, and no toppings. 🍦
+Answer: ExpressiveOS 2.0.1 Vanilla! Glass on request, a What's New tour, and still no Google apps. 🍦
 
 ───────────────────────
 
 🛡️ Verification & Technical Details
 ==============================
 
-- ROM Version: 2.0 Vanilla, Official
-- Build: ExpressiveOS-17.0-20261217-grizzly-2.0-Vanilla-Official
+- ROM Version: 2.0.1 Vanilla, Official
+- Build: ExpressiveOS-17.0-20261221-grizzly-2.0.1-Vanilla-Official
 - Android: 17, security patch 2026-12-05
-- Fastboot package SHA-256: 0b5c2856c0aacefea7b07534891b9010592e3f821f2f0be6e9daeadeac4e066a
+- Fastboot package SHA-256: db3d65c9f2191af214442c9c988e5ad48f82e6255ecd3462e9312ef05c685a19
 - Signing keys: signed with the ExpressiveOS Vanilla release keys and verified boot key.
 - Update certificate SHA-256: 95906E2670BF98C3CB0F3E1F574194227A366B772514DC19AC6FBA3FEF41CF93
 
 🔗 Links & Downloads:
-- Downloads: https://eos.mje.ninja/grizzly/ExpressiveOS-17.0-20261217-grizzly-2.0-Vanilla-Official/
+- Downloads: https://eos.mje.ninja/grizzly/ExpressiveOS-17.0-20261221-grizzly-2.0.1-Vanilla-Official/
 - Install guide: https://github.com/mjevange/expressiveos-vanilla/blob/main/install.md
 - microG guide: https://github.com/mjevange/expressiveos-vanilla/blob/main/microg.md
-- BakaSU app (Nightly): https://github.com/Baka-SU/BakaSU/actions
+- BakaSU app (v1.0.0): https://github.com/Baka-SU/BakaSU/releases/tag/v1.0.0
 - Source code: https://github.com/ExpressiveOS
 - Announcements Channel: @ExpressiveGroup (https://t.me/ExpressiveGroup)
 
