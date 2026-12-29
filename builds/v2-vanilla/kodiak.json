@@ -1,3 +1,24 @@
 {
-  "response": []
+  "response": [
+    {
+      "maintainer": "mjevange",
+      "currently_maintained": true,
+      "oem": "Google",
+      "device": "kodiak",
+      "filename": "ExpressiveOS-17.0-20261229-kodiak-2.0.3-Vanilla-Official-ota.zip",
+      "download": "https://eos.mje.ninja/kodiak/ExpressiveOS-17.0-20261229-kodiak-2.0.3-Vanilla-Official/ExpressiveOS-17.0-20261229-kodiak-2.0.3-Vanilla-Official-ota.zip",
+      "timestamp": 1798565255,
+      "md5": "279035f7e4fb60090b427b99e70bd6d1",
+      "sha256": "3b080b610725e1725a8bebb0657adaf5aebc5fc815b34b11aee7ead5decb046b",
+      "size": 2534091570,
+      "version": "2.0.3-Vanilla",
+      "buildtype": "user",
+      "os_patch_level": "2026-12-05",
+      "ota_property_files": "payload_metadata.bin:3703:45129,payload.bin:3703:2534084858,payload_properties.txt:2534088619:155,apex_info.pb:1773:1442,care_map.pb:3262:394,metadata:69:685,metadata.pb:822:903",
+      "forum": "",
+      "firmware": "https://eos.mje.ninja/kodiak/firmware/CP4A.261205.008.B2/",
+      "paypal": "",
+      "github": "mjevange"
+    }
+  ]
 }
