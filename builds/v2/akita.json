@@ -1,0 +1,23 @@
+{
+  "response": [
+    {
+      "maintainer": "denson9874",
+      "currently_maintained": true,
+      "oem": "Google",
+      "device": "Pixel 8a",
+      "filename": "ExpressiveOS-17.0-20261230-akita-2.0.3-Official-r2.zip",
+      "download": "https://ota-mirror.daryldenson-apps.workers.dev/expressiveos/v2/akita/ota/ExpressiveOS-17.0-20261230-akita-2.0.3-Official-r2.zip",
+      "timestamp": 1798600656,
+      "md5": "2f81729edffe5fb343db3c0bbd262915",
+      "sha256": "3fec3c9b570b56c815c2c50926cac0f81013d7e179a7404e496721c3ddb7f4b7",
+      "size": 3415349459,
+      "version": "2.0.3",
+      "buildtype": "user",
+      "os_patch_level": "2026-12-05",
+      "forum": "",
+      "firmware": "https://developers.google.com/android/images#akita",
+      "paypal": "",
+      "github": "denson9874"
+    }
+  ]
+}
