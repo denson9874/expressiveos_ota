@@ -1,0 +1,61 @@
+ExpressiveOS 2.0.3 for the Pixel 8a
+==============================
+
+ExpressiveOS 2.0.3 is a feature and stability update on the Android 17.2 AOSP foundation (CP4A.261205.008.B2, December 2026 security patch). It upgrades to Expressive Launcher 5.3.2 and brings status bar height and padding controls, Liquid Glass transparency tuning, five live-previewed volume panel styles, dual SIM signal icons, double twist gestures, Now Playing lock screen and Dynamic Bar fixes, a Quick Settings scroll-lock fix, and charging bypass reliability improvements.
+Already on ExpressiveOS 2.0, 2.0.1, or 2.0.2? Open Settings → System → Updater to install 2.0.3 in place while keeping your apps and data. Coming from 1.3.1 or stock Android requires a one-time clean install via the web installer or fastboot (back up first).
+
+───────────────────────
+
+✨ What's New & Fixed Since 2.0.2
+==============================
+
+1. 🎨 Status Bar, Liquid Glass & Volume Panel (Expressive Studio + SystemUI)
+- Status bar height: scale the status bar between 25% and 150% in Expressive Studio → Status bar. Below 100%, it can sit thinner than the camera cutout while apps expand up beside it.
+- Status bar padding: moving the clock and icons toward the edges no longer clips them on the home screen or lock screen, and icons stay vertically aligned.
+- Dual SIM signal icons: choose between a single combined signal icon or separate per-SIM icons in Expressive Studio → Status bar.
+- Liquid Glass readability toggle: a new Prioritise readability switch in Expressive Studio → Themes → Glass lets you choose between extra contrast or full transparency matching your tint.
+- Volume panel styles: switch between five volume panel looks with live previews directly in Expressive Studio.
+
+2. 🎵 Now Playing, Gestures & HiLight
+- Now Playing on the lock screen & Dynamic Bar: fixed an issue where Now Playing stayed hidden on the lock screen when songs were recognized, and added a dedicated Now Playing toggle under Expressive Studio → Miscellaneous → Dynamic Bar.
+- Double twist gesture: twist your phone twice to launch the camera or any action from the shake gesture list (Expressive Studio → Miscellaneous).
+
+3. 🚀 Expressive Launcher 5.3.2 (Upgraded from 5.3.1)
+- App Drawer text color & row count: choose Auto, Light, or Dark label colors under App Drawer → Style, set explicit row counts (4–10 or Auto) under App Drawer → Grid → App drawer rows, and enjoy cutout-safe top clearance so the top row never overlaps the status bar.
+- Upgrade stability & translations: fixes in-place launcher upgrade stability and expands Russian, Korean, and French translations across the launcher and Discover companion setup.
+
+4. 🛠️ Reliability & Bug Fixes
+- Quick Settings scroll lock: fixed an issue where Quick Settings could stop responding to upward swipes to close when media was playing or on taller tile grids.
+- Charging bypass & Game Space: fixed charging re-enable on bypass-only hardware, cleanly reset transient Quick Settings bypass tile state across reboots without touching user charging limits, and kept Charging Control Settings synced live.
+- Updater screen-off installs: the Updater now holds a wake lock while applying updates so installs finish cleanly with the screen turned off.
+
+───────────────────────
+
+💬 Community Notes
+==============================
+
+- Who it's for: the Pixel 8a (akita) only. Install the build made for your exact phone.
+- Updating from 2.0 / 2.0.1 / 2.0.2: open Settings → System → Updater and install 2.0.3; your apps and data stay.
+- Root choice: ships with Wild Kernels r24 (BakaSU v1.0.0, 6.1.162); prefer no root? Pick Stock in the web installer or flash boot-stock.img.
+- Found a bug? Post it with logs in the Bugs topic of the Expressive Group on Telegram or on GitHub.
+
+───────────────────────
+
+🛡️ Verification & Technical Details
+==============================
+
+- ROM Version: 2.0.3, Official
+- Build: ExpressiveOS-17.0-20261230-akita-2.0.3-Official
+- Android: 17, security patch 2026-12-05
+- Fastboot package SHA-256: 09fd2b29716c094400af693b875113093df515662ca07ddc14d4006b642017b2
+- Kit revision: 0dd1ea8fc7473796fc84e7d6594618a4c3890aef
+- Signing keys: signed with the pinned ExpressiveOS release keys and verified boot key.
+
+🔗 Links & Downloads:
+- Web installer: https://expressiveos-flash.daryldenson-apps.workers.dev
+- Downloads: https://expressiveos-flash.daryldenson-apps.workers.dev
+- BakaSU app (v1.0.0): https://github.com/Baka-SU/BakaSU/releases/tag/v1.0.0
+- Source code: https://github.com/ExpressiveOS
+- Announcements Channel: @ExpressiveGroup (https://t.me/ExpressiveGroup)
+
+ExpressiveOS is an independent ROM built on AOSP. See each source repository's license and upstream notices.
