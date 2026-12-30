@@ -1,0 +1,24 @@
+{
+  "response": [
+    {
+      "maintainer": "mjevange",
+      "currently_maintained": true,
+      "oem": "Google",
+      "device": "shiba",
+      "filename": "ExpressiveOS-17.0-20261230-shiba-2.0.3-Vanilla-Official-ota.zip",
+      "download": "https://eos.mje.ninja/shiba/ExpressiveOS-17.0-20261230-shiba-2.0.3-Vanilla-Official/ExpressiveOS-17.0-20261230-shiba-2.0.3-Vanilla-Official-ota.zip",
+      "timestamp": 1798617693,
+      "md5": "cc473f0f9b35171a8a5dcdbdd778bc5f",
+      "sha256": "88e80950748115c1aa667dc01581870a0903e15cee676025cdefa61a2f328492",
+      "size": 2106555707,
+      "version": "2.0.3-Vanilla",
+      "buildtype": "user",
+      "os_patch_level": "2026-12-05",
+      "ota_property_files": "payload_metadata.bin:4517:44694,payload.bin:4517:2106548181,payload_properties.txt:2106552756:155,apex_info.pb:1858:1714,care_map.pb:3619:851,metadata:69:682,metadata.pb:819:991",
+      "forum": "",
+      "firmware": "https://eos.mje.ninja/shiba/firmware/CP4A.261205.008.B2/",
+      "paypal": "",
+      "github": "mjevange"
+    }
+  ]
+}
